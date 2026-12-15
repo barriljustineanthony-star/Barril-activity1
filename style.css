@@ -1,0 +1,41 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; color: white; min-height: 100vh; background: linear-gradient(#8fb3a6, #1f4a3c); display: flex; flex-direction: column; }
+nav { padding: 15px 20px; display: flex; gap: 8px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; font-size: 14px; padding: 4px 10px; border-radius: 6px; background: rgba(255,255,255,0.25); }
+nav a.active { background: #e8e6a0; color: #1f4a3c; }
+main { flex: 1; padding: 20px 40px; }
+h1 { font-size: 56px; font-style: italic; font-weight: bold; }
+p { line-height: 1.5; }
+.btn { display: inline-block; padding: 10px 20px; border-radius: 30px; text-decoration: none; margin-right: 10px; border: 1px solid white; color: white; }
+.btn.yellow { background: #e8e6a0; color: #1f4a3c; border-color: #e8e6a0; }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.hero img { width: 280px; border: 2px solid white; border-radius: 12px; }
+.hero p { margin: 10px 0 20px; }
+.cards { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; justify-content: center; }
+.card { background: rgba(255,255,255,0.15); border-radius: 16px; padding: 20px; width: 300px; }
+.card img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+.card h3 { margin-bottom: 6px; }
+.coming-soon { margin-top: 20px; text-align: center; padding: 12px; background: rgba(255,255,255,0.1); border-radius: 16px; }
+.contact { display: flex; gap: 40px; flex-wrap: wrap; }
+.contact > div { flex: 1; min-width: 280px; }
+.info { background: rgba(255,255,255,0.25); padding: 10px 16px; border-radius: 30px; margin-top: 15px; }
+form { background: rgba(255,255,255,0.2); padding: 20px; border-radius: 20px; }
+form h2 { margin-bottom: 15px; }
+label { display: block; font-size: 13px; margin-top: 10px; }
+input, textarea, select { width: 100%; padding: 8px; margin-top: 4px; background: transparent; border: 1px solid white; border-radius: 10px; color: white; }
+textarea { height: 110px; }
+button { margin-top: 15px; padding: 8px 16px; border: none; border-radius: 20px; background: #e8e6a0; color: #1f4a3c; cursor: pointer; }
+footer { padding: 15px 40px; background: rgba(0,0,0,0.25); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 14px; }
+footer a { color: white; margin-left: 10px; }
+
+option { color: #1f4a3c; }
+.card.wide { width: 100%; margin-top: 20px; }
+.wide p, .wide h2 { margin-bottom: 12px; }
+.wide ul { margin-left: 20px; line-height: 1.8; }
+.cards img { height: 180px; object-fit: cover; }
+figcaption { text-align: center; }
+table { width: 100%; margin-top: 30px; border-collapse: collapse; background: rgba(255,255,255,0.15); }
+th, td { padding: 10px; border: 1px solid white; text-align: left; }
+th { background: #e8e6a0; color: #1f4a3c; }
+
+@media (max-width: 600px) { h1 { font-size: 40px; } main { padding: 20px; } }
